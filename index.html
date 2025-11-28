@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-4">
+  <div class="container-fluid fs-5 ">
+    <a class="navbar-brand" href="#">
+      <i class="fa-solid fa-cloud-moon-rain"  ></i>
+      Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Live Camera</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Photo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Contact</a>
+        </li>
+      
+      </ul>
+    </div>
+  </div>
+</nav>
+<main>
+  <section class="search py-5">
+    <div class="input-group mb-3 container m-auto">
+  <input type="text" class="form-control " placeholder="Find your loction" aria-label="Find your loction" aria-describedby="button2">
+  <button class="btn btn-primary" type="button" id="button2">Find</button>
+</div>
+  </section>
+  <section class="cards">
+    <div class="container">
+      <div class="row d-lg-flex">
+        <div class="todaycard Card col-lg-4 text-center" style=" width: 18rem;"> 
+  <div class="header p-2 fw-normal d-flex flex-wrap justify-content-between align-items-center">
+    <span class="day">${ today}</span>
+    <span class="date">${month} -${day}</span>
+</div>
+<div class="status p-3">
+<span class="city">${city}</span>
+<div class="details">
+  <div class="box d-flex flex-lg-column">
+    <div class="degree fw-bold text-white">${temp}</div>
+    <div class="imge d-flex align-items-center">
+      <img src="${imgUrl}" alt="sun" class="w-100">
+    </div>
+  </div>
+  <span class="general status">${text}</span>
+</div>
+<div class="otherdatail my-3 d-flex">
+  <div class="umberallla me-3">
+    <span class="day">${humidity}</span>
+  </div>
+  <div class="windme-3">
+    <span class="day">${wind_kph}</span>
+  </div>
+  <div class="compass me-3">
+    <span class="day">${wind_dir}</span>
+  </div>
+</div>
+</div>
+        </div>
+
+        <div class="tommorrowcard Card col-lg-4 text-center" style=" width: 18rem;"> 
+  <div class="header p-2 ">
+    <span class="day">${day}</span>
+</div>
+<div class="details pb-5 d-flex flex-column align-items-center">
+<div class="imge">
+      <img src="${imgUrl}" alt="sun" class="w-100">
+    </div>
+    <span class="degreeday fw-bold text-white">${max}</span>
+    <span class="degreenight fw-bold text-white">${min}</span>
+    <span class="general status">${text}</span>
+</div>
+        </div>
+        <div class="aftertommorrowcard Card col-lg-4 text-center" style=" width: 18rem;"> 
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <h6 class="card-subtitle mb-2 text-body-secondary">Card subtitle</h6>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="card-link">Card link</a>
+    <a href="#" class="card-link">Another link</a>
+</div>
+        </div>
+      </div>
+    </div>
+  
+  </section> 
+</main>
+<footer>
+  <div class="container pt-5">
+    <div class="row">
+      <div class="subscribe col-lg-8 d-flex input-group mb-3 container m-auto">
+  <input type="text" class="form-control " placeholder="Enter your email to subscribe" aria-label="Enter your email to subscribe" aria-describedby="btn2">
+  <button class="btn btn-primary" type="button" id="btn2">subscribe</button>
+</div>
+      </div>
+      <div class="social col-lg-4 py-sm-3 py-lg-0 d-flex">
+<a href="#"><i class="fa-brands fa-facebook"></i></a>
+<a href="#"><i class="fa-brands fa-twitter"></i></a>
+<a href="#"><i class="fa-brands fa-google-plus"></i></a>
+<a href="#"><i class="fa-brands fa-pinterest"></i></a>
+      </div>
+      <div class="col-12 py-3">
+<p>Lorem ighjkl.qwertyuiiujyhgtrfdcfvgbhnjmkjhgcfvghj</p>
+      </div>
+    </div>
+  </div>
+</footer>
+  
+
+    
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
+
+
